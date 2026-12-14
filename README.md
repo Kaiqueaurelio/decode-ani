@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="assets/app-icon/hicolor/256x256/apps/ai.storyteller.anicraft.png" width="128" height="128" alt="Ícone do Decode Ani">
-</p>
 
 <h1 align="center">Decode Ani</h1>
 
