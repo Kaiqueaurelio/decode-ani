@@ -435,7 +435,7 @@ fn report_launch_profile_error(error: &str) {
             return;
         }
         let _ = rfd::MessageDialog::new()
-            .set_title(tr!("AniCraft Nightly"))
+            .set_title(tr!("Decode Ani Nightly"))
             .set_description(error)
             .set_level(rfd::MessageLevel::Error)
             .set_buttons(rfd::MessageButtons::Ok)

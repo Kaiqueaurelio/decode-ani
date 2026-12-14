@@ -1084,7 +1084,7 @@ impl App {
         app.apply_prefs(ctx);
         crate::brushtool::restore(&mut app);
         app.decode_sounds();
-        app.status_ok(tr!("Welcome to AniCraft. Press Enter to play the sample animation."));
+        app.status_ok(tr!("Welcome to Decode Ani. Press Enter to play the sample animation."));
         if let Some(e) = recovery_err {
             app.status_err(e);
         }
@@ -4996,7 +4996,7 @@ impl App {
     fn about_window(&mut self, ctx: &egui::Context) {
         let mut open = self.show_about;
         let nightly = !crate::platform::stable_services_allowed();
-        let title = if nightly { tr!("About AniCraft Nightly") } else { tr!("About AniCraft") };
+        let title = if nightly { tr!("About Decode Ani Nightly") } else { tr!("About Decode Ani") };
         let shown = crate::windows::new(ctx, title).id(egui::Id::unique("about_window")).open(&mut open).collapsible(false).resizable(false).show(ctx, |ui| {
             ui.add(egui::Image::new((app_mark(ctx).id(), egui::vec2(64.0, 64.0))));
             ui.heading(crate::platform::name());

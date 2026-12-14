@@ -876,8 +876,8 @@ enum ThemeAct {
 /// Titles are English keys, translated where they are drawn; the licence texts stay as written.
 const NOTICES: &[(&str, &str)] = &[
     (tr_noop!("NOTICE"), include_str!("../NOTICE")),
-    (tr_noop!("AniCraft: MIT License"), include_str!("../LICENSE-MIT")),
-    (tr_noop!("AniCraft: Apache License 2.0"), include_str!("../LICENSE-APACHE")),
+    (tr_noop!("Decode Ani: MIT License"), include_str!("../LICENSE-MIT")),
+    (tr_noop!("Decode Ani: Apache License 2.0"), include_str!("../LICENSE-APACHE")),
     (tr_noop!("Font: Ubuntu Light (Ubuntu Font Licence 1.0)"), include_str!("../licenses/fonts/UFL-1.0-Ubuntu-font.txt")),
     (tr_noop!("Font: Hack (MIT, Bitstream Vera)"), include_str!("../licenses/fonts/LICENSE-Hack.txt")),
     (tr_noop!("Font: Noto Emoji (SIL OFL 1.1)"), include_str!("../licenses/fonts/OFL-1.1-NotoEmoji.txt")),
@@ -901,7 +901,7 @@ fn licenses(app: &mut App, ctx: &egui::Context) {
         .default_width(680.0)
         .default_height(560.0)
         .show(ctx, |ui| {
-            ui.label(text(Type::Body, tr!("AniCraft is free software: MIT OR Apache-2.0, at your option.")).strong());
+            ui.label(text(Type::Body, tr!("Decode Ani is free software: MIT OR Apache-2.0, at your option.")).strong());
             ui.label(
                 text(Type::Body, tr!("It is an independent project, not affiliated with or endorsed by Adobe. Bundled fonts and Rust crates keep their own permissive licences, listed below."))
                     .color(T.text_dim),
